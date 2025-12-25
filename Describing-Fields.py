@@ -16,6 +16,6 @@ for child in desc.children:
                                                      ))
     print( 'and Fields:')
     for f in child.fields:
-        print('     {0} of type {1}'.format(f.name,f.type)) 
+        print('   {0} of type {1}'.format(f.name,f.type)) 
 
 print('\nScript completed')
